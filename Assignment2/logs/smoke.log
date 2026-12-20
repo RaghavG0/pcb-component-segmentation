@@ -1,0 +1,7 @@
+[2026-11-16 02:42:44] START smoke
+m2f_pcb_seed999: params total=19,296,964 trainable=19,296,964
+it 50/100 loss 91.462 cls 2.596 bce 0.152 dice 0.990 lr 2.00e-05 0.66s/it
+it 100/100 loss 62.741 cls 1.130 bce 0.056 dice 0.975 lr 4.00e-05 0.47s/it
+EVAL it 100: val_loss 7.162 | sem F1 0.0025 mIoU 0.0013 tau 0.55 C1 0.0022 | inst F1 0.0000 AP50 0.0000 mAP 0.0000 tau 0.0 C2 0.0000 (1s)
+DONE m2f_pcb_seed999 {'C1': 0.002207027549219634, 'C2': 0.0}
+[2026-11-16 02:44:08] END rc=0

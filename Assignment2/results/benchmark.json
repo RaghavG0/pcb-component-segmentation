@@ -1,0 +1,44 @@
+{
+ "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "input": "1 x 3 x 1024 x 1024 tile, bf16 autocast, batch 1",
+ "models": {
+  "m2f_vanilla": {
+   "params_total": 19295210,
+   "params_inference": 19295210,
+   "params_trainable_during_training": 19295210,
+   "ms_per_tile": 22.73,
+   "peak_mem_mb": 890.4,
+   "E_i": 1.1,
+   "compliant": true
+  },
+  "m2f_qsel": {
+   "params_total": 19296964,
+   "params_inference": 19296964,
+   "params_trainable_during_training": 19296964,
+   "ms_per_tile": 19.81,
+   "peak_mem_mb": 891.0,
+   "E_i": 1.1,
+   "compliant": true
+  },
+  "m2f_pcb": {
+   "params_total": 19296964,
+   "params_inference": 19296964,
+   "params_trainable_during_training": 19296964,
+   "ms_per_tile": 19.91,
+   "peak_mem_mb": 891.8,
+   "E_i": 1.1,
+   "compliant": true
+  },
+  "a1_yolo11n": {
+   "params_total": 2863483,
+   "params_inference": 2863483,
+   "params_trainable_during_training": 2863483,
+   "ms_per_tile": 6.26,
+   "peak_mem_mb": 180.2,
+   "E_i": 1.1,
+   "compliant": true
+  }
+ },
+ "P_max_yolo26m_seg_fused": 23569148,
+ "yolo26l_seg_fused": 27965436
+}

@@ -1,0 +1,164 @@
+[2026-11-16 12:19:23] START finalize
+final trial: m2f_pcb
+runs/m2f_vanilla/export/best_semantic.ckpt 36.90309429168701 MB, threshold 0.6 iter 22000
+runs/m2f_vanilla/export/best_instance.ckpt 36.90315532684326 MB, threshold 0.2 iter 24000
+runs/m2f_qsel/export/best_semantic.ckpt 36.90917491912842 MB, threshold 0.6 iter 22000
+runs/m2f_qsel/export/best_instance.ckpt 36.90929698944092 MB, threshold 0.75 iter 22000
+runs/m2f_pcb/export/best_semantic.ckpt 36.90917491912842 MB, threshold 0.45 iter 22000
+runs/m2f_pcb/export/best_instance.ckpt 36.90929698944092 MB, threshold 0.5 iter 24000
+YOLO26m-seg summary (fused): 146 layers, 23,569,148 parameters, 0 gradients, 121.7 GFLOPs
+YOLO26l-seg summary (fused): 204 layers, 27,965,436 parameters, 0 gradients, 140.1 GFLOPs
+{
+ "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "input": "1 x 3 x 1024 x 1024 tile, bf16 autocast, batch 1",
+ "models": {
+  "m2f_vanilla": {
+   "params_total": 19295210,
+   "params_inference": 19295210,
+   "params_trainable_during_training": 19295210,
+   "ms_per_tile": 22.73,
+   "peak_mem_mb": 890.4,
+   "E_i": 1.1,
+   "compliant": true
+  },
+  "m2f_qsel": {
+   "params_total": 19296964,
+   "params_inference": 19296964,
+   "params_trainable_during_training": 19296964,
+   "ms_per_tile": 19.81,
+   "peak_mem_mb": 891.0,
+   "E_i": 1.1,
+   "compliant": true
+  },
+  "m2f_pcb": {
+   "params_total": 19296964,
+   "params_inference": 19296964,
+   "params_trainable_during_training": 19296964,
+   "ms_per_tile": 19.91,
+   "peak_mem_mb": 891.8,
+   "E_i": 1.1,
+   "compliant": true
+  },
+  "a1_yolo11n": {
+   "params_total": 2863483,
+   "params_inference": 2863483,
+   "params_trainable_during_training": 2863483,
+   "ms_per_tile": 6.26,
+   "peak_mem_mb": 180.2,
+   "E_i": 1.1,
+   "compliant": true
+  }
+ },
+ "P_max_yolo26m_seg_fused": 23569148,
+ "yolo26l_seg_fused": 27965436
+}
+model m2f_pcb params=19,296,964 t*=0.45 scale=0.75 boards=12 device=cuda
+pcb1_rec1: foreground 9.15% in 37.33s
+pcb15_rec1: foreground 3.59% in 8.26s
+pcb29_rec1: foreground 5.40% in 10.74s
+pcb43_rec1: foreground 4.77% in 7.96s
+pcb57_rec1: foreground 2.70% in 10.85s
+pcb71_rec1: foreground 1.64% in 7.88s
+pcb85_rec1: foreground 5.19% in 27.85s
+pcb99_rec1: foreground 5.74% in 21.09s
+pcb113_rec1: foreground 1.23% in 10.0s
+pcb127_rec1: foreground 8.79% in 24.7s
+pcb141_rec1: foreground 8.66% in 14.92s
+pcb155_rec1: foreground 4.57% in 17.74s
+model m2f_pcb params=19,296,964 t*=0.5 scale=0.75 boards=12 device=cuda
+pcb1_rec1: 548 instances in 21.48s
+pcb15_rec1: 178 instances in 7.38s
+pcb29_rec1: 501 instances in 21.81s
+pcb43_rec1: 260 instances in 10.88s
+pcb57_rec1: 170 instances in 8.39s
+pcb71_rec1: 113 instances in 7.43s
+pcb85_rec1: 589 instances in 20.47s
+pcb99_rec1: 392 instances in 8.83s
+pcb113_rec1: 74 instances in 5.67s
+pcb127_rec1: 403 instances in 17.22s
+pcb141_rec1: 210 instances in 8.09s
+pcb155_rec1: 406 instances in 13.14s
+model m2f_vanilla params=19,295,210 t*=0.6 scale=0.75 boards=12 device=cuda
+pcb1_rec1: foreground 11.48% in 27.57s
+pcb15_rec1: foreground 3.19% in 8.61s
+pcb29_rec1: foreground 6.64% in 25.59s
+pcb43_rec1: foreground 7.33% in 14.08s
+pcb57_rec1: foreground 3.34% in 6.08s
+pcb71_rec1: foreground 3.00% in 7.85s
+pcb85_rec1: foreground 5.56% in 20.61s
+pcb99_rec1: foreground 5.80% in 15.66s
+pcb113_rec1: foreground 1.05% in 4.22s
+pcb127_rec1: foreground 9.64% in 19.8s
+pcb141_rec1: foreground 7.52% in 9.44s
+pcb155_rec1: foreground 6.44% in 14.82s
+model m2f_vanilla params=19,295,210 t*=0.2 scale=0.75 boards=12 device=cuda
+pcb1_rec1: 809 instances in 8.45s
+pcb15_rec1: 338 instances in 1.44s
+pcb29_rec1: 767 instances in 3.62s
+pcb43_rec1: 450 instances in 2.1s
+pcb57_rec1: 231 instances in 1.18s
+pcb71_rec1: 283 instances in 1.26s
+pcb85_rec1: 818 instances in 2.81s
+pcb99_rec1: 643 instances in 2.27s
+pcb113_rec1: 188 instances in 1.28s
+pcb127_rec1: 661 instances in 2.78s
+pcb141_rec1: 304 instances in 1.73s
+pcb155_rec1: 598 instances in 2.23s
+model m2f_qsel params=19,296,964 t*=0.6 scale=0.75 boards=12 device=cuda
+pcb1_rec1: foreground 10.92% in 4.1s
+pcb15_rec1: foreground 3.04% in 1.84s
+pcb29_rec1: foreground 5.12% in 4.79s
+pcb43_rec1: foreground 4.02% in 2.64s
+pcb57_rec1: foreground 2.20% in 1.94s
+pcb71_rec1: foreground 1.19% in 2.1s
+pcb85_rec1: foreground 3.97% in 3.88s
+pcb99_rec1: foreground 6.86% in 3.05s
+pcb113_rec1: foreground 3.33% in 1.71s
+pcb127_rec1: foreground 7.82% in 3.31s
+pcb141_rec1: foreground 6.54% in 1.85s
+pcb155_rec1: foreground 4.88% in 2.27s
+model m2f_qsel params=19,296,964 t*=0.75 scale=0.75 boards=12 device=cuda
+pcb1_rec1: 858 instances in 29.99s
+pcb15_rec1: 332 instances in 7.76s
+pcb29_rec1: 806 instances in 42.91s
+pcb43_rec1: 450 instances in 17.32s
+pcb57_rec1: 257 instances in 6.82s
+pcb71_rec1: 275 instances in 1.35s
+pcb85_rec1: 815 instances in 31.79s
+pcb99_rec1: 667 instances in 17.59s
+pcb113_rec1: 198 instances in 1.17s
+pcb127_rec1: 696 instances in 28.8s
+pcb141_rec1: 309 instances in 7.98s
+pcb155_rec1: 620 instances in 2.2s
+model m2f_pcb params=19,296,964 t*=0.45 scale=0.75 boards=12 device=cuda
+pcb1_rec1: foreground 9.15% in 2.38s
+pcb15_rec1: foreground 3.59% in 1.36s
+pcb29_rec1: foreground 5.40% in 2.13s
+pcb43_rec1: foreground 4.77% in 7.79s
+pcb57_rec1: foreground 2.70% in 6.14s
+pcb71_rec1: foreground 1.64% in 5.55s
+pcb85_rec1: foreground 5.19% in 18.09s
+pcb99_rec1: foreground 5.74% in 6.18s
+pcb113_rec1: foreground 1.23% in 1.24s
+pcb127_rec1: foreground 8.79% in 7.85s
+pcb141_rec1: foreground 8.66% in 4.7s
+pcb155_rec1: foreground 4.57% in 9.26s
+model m2f_pcb params=19,296,964 t*=0.5 scale=0.75 boards=12 device=cuda
+pcb1_rec1: 898 instances in 19.45s
+pcb15_rec1: 344 instances in 4.8s
+pcb29_rec1: 800 instances in 2.14s
+pcb43_rec1: 466 instances in 1.26s
+pcb57_rec1: 276 instances in 0.96s
+pcb71_rec1: 278 instances in 0.93s
+pcb85_rec1: 898 instances in 17.39s
+pcb99_rec1: 676 instances in 11.66s
+pcb113_rec1: 188 instances in 3.81s
+pcb127_rec1: 715 instances in 15.25s
+pcb141_rec1: 281 instances in 2.8s
+pcb155_rec1: 657 instances in 11.75s
+m2f_vanilla {'semantic': {'tau': 0.6, 'f1_macro_ps': 0.1475, 'miou_ps': 0.0929, 'precision_macro_ps': 0.1486, 'recall_macro_ps': 0.2269, 'C1_ps': 0.1339}, 'instance': {'tau': 0.2, 'f1_ps': 0.2494, 'precision_ps': 0.2102, 'recall_ps': 0.3064, 'AP50_ps': 0.0772, 'mAP50_95_ps': 0.0399, 'matched_iou': 0.6905, 'matched_dice': 0.8119, 'C2_ps': 0.2063}}
+m2f_qsel {'semantic': {'tau': 0.6, 'f1_macro_ps': 0.1606, 'miou_ps': 0.1014, 'precision_macro_ps': 0.191, 'recall_macro_ps': 0.1709, 'C1_ps': 0.1458}, 'instance': {'tau': 0.75, 'f1_ps': 0.3042, 'precision_ps': 0.3657, 'recall_ps': 0.2603, 'AP50_ps': 0.0841, 'mAP50_95_ps': 0.0367, 'matched_iou': 0.6789, 'matched_dice': 0.8039, 'C2_ps': 0.2492}}
+m2f_pcb {'semantic': {'tau': 0.45, 'f1_macro_ps': 0.1473, 'miou_ps': 0.097, 'precision_macro_ps': 0.1676, 'recall_macro_ps': 0.176, 'C1_ps': 0.1348}, 'instance': {'tau': 0.5, 'f1_ps': 0.2876, 'precision_ps': 0.2903, 'recall_ps': 0.285, 'AP50_ps': 0.0965, 'mAP50_95_ps': 0.047, 'matched_iou': 0.6969, 'matched_dice': 0.8163, 'C2_ps': 0.2398}}
+a1_yolo11n {'semantic': {'tau': 0.45, 'f1_macro_ps': 0.112, 'miou_ps': 0.0686, 'precision_macro_ps': 0.0918, 'recall_macro_ps': 0.2175, 'C1_ps': 0.1011}, 'instance': {'tau': 0.35, 'f1_ps': 0.2678, 'precision_ps': 0.4615, 'recall_ps': 0.1886, 'AP50_ps': 0.085, 'mAP50_95_ps': 0.0489, 'matched_iou': 0.7747, 'matched_dice': 0.8685, 'C2_ps': 0.2221}}
+plots written to /home/csisdl_13/a2/code/results/plots
+[2026-11-16 12:41:47] END rc=0

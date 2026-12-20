@@ -1,0 +1,3 @@
+test_clean {'tiles': 330, 'instances': 4441}
+m2f_pcb test_clean C1 0.2235 C2 0.3402 instF1 0.3936 AP50 0.1801 {'small': 0.7786, 'medium': 0.5468, 'large': 0.3282} BF 0.8098 123s
+written results/heldout_m2f_pcb_tta.json

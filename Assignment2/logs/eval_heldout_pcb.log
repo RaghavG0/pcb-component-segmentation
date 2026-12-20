@@ -1,0 +1,5 @@
+val_clean {'tiles': 57, 'instances': 963}
+test_clean {'tiles': 330, 'instances': 4441}
+m2f_pcb val_clean C1 0.5303 C2 0.6960 instF1 0.7495 AP50 0.5358 {'small': 0.7352, 'medium': 0.6343, 'large': 0.6781} BF 0.659 169s
+m2f_pcb test_clean C1 0.2215 C2 0.3474 instF1 0.4071 AP50 0.1682 {'small': 0.7369, 'medium': 0.5047, 'large': 0.2885} BF 0.8113 647s
+written results/heldout_m2f_pcb.json

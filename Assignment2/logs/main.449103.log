@@ -1,0 +1,10 @@
+name, memory.total [MiB], driver_version
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.126.20
+env ok 2.7.1+cu128 True
+[2026-11-16 02:44:08] START train_pcb_vanilla
+[2026-11-16 07:46:05] END rc=0
+[2026-11-16 07:46:05] START train_qsel_teacher
+[2026-11-16 12:12:53] END rc=0
+[2026-11-16 12:12:54] START baseline
+[2026-11-16 12:19:23] END rc=0
+PIPELINE_DONE

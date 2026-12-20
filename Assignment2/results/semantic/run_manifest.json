@@ -1,0 +1,158 @@
+{
+ "task": "semantic",
+ "group": "CSF425_2026_13",
+ "checkpoint": "best_semantic.ckpt",
+ "model_md5": "108cfec00da6b2b89c1e731368085718",
+ "run_id": "m2f_pcb",
+ "params_inference": 19296964,
+ "threshold_source_val": 0.45,
+ "threshold_used": 0.45,
+ "inference_scale": 0.75,
+ "tile": 1024,
+ "overlap": 0.25,
+ "command": "python inference_semantic.py --input data/pcb_dslr --boards pcb1_rec1,pcb15_rec1,pcb29_rec1,pcb43_rec1,pcb57_rec1,pcb71_rec1,pcb85_rec1,pcb99_rec1,pcb113_rec1,pcb127_rec1,pcb141_rec1,pcb155_rec1 --out results/semantic --gradcam --cam-class R,C,U,J --save-conf",
+ "software": {
+  "python": "3.11.13",
+  "torch": "2.7.1+cu128",
+  "timm": "1.0.30",
+  "numpy": "2.4.6",
+  "opencv": "5.0.0",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+ },
+ "started": "2026-11-16T06:54:20.716419+00:00",
+ "finished": "2026-11-16T06:57:40.125897+00:00",
+ "boards": [
+  {
+   "board_id": "pcb1_rec1",
+   "image": "/home/csisdl_13/a2/code/data/pcb_dslr/pcb1/rec1.jpg",
+   "height": 3280,
+   "width": 4928,
+   "foreground_share": 0.091538,
+   "inference_seconds": 7.57,
+   "total_seconds": 37.33,
+   "peak_gpu_mem_mb": 5616.609375,
+   "timestamp": "2026-11-16T06:54:58.045910+00:00"
+  },
+  {
+   "board_id": "pcb15_rec1",
+   "image": "/home/csisdl_13/a2/code/data/pcb_dslr/pcb15/rec1.jpg",
+   "height": 3280,
+   "width": 4928,
+   "foreground_share": 0.035907,
+   "inference_seconds": 0.81,
+   "total_seconds": 8.26,
+   "peak_gpu_mem_mb": 4592.14794921875,
+   "timestamp": "2026-11-16T06:55:06.308050+00:00"
+  },
+  {
+   "board_id": "pcb29_rec1",
+   "image": "/home/csisdl_13/a2/code/data/pcb_dslr/pcb29/rec1.jpg",
+   "height": 3280,
+   "width": 4928,
+   "foreground_share": 0.054044,
+   "inference_seconds": 2.08,
+   "total_seconds": 10.74,
+   "peak_gpu_mem_mb": 5557.25048828125,
+   "timestamp": "2026-11-16T06:55:17.053298+00:00"
+  },
+  {
+   "board_id": "pcb43_rec1",
+   "image": "/home/csisdl_13/a2/code/data/pcb_dslr/pcb43/rec1.jpg",
+   "height": 3280,
+   "width": 4928,
+   "foreground_share": 0.047674,
+   "inference_seconds": 1.16,
+   "total_seconds": 7.96,
+   "peak_gpu_mem_mb": 4847.88232421875,
+   "timestamp": "2026-11-16T06:55:25.017212+00:00"
+  },
+  {
+   "board_id": "pcb57_rec1",
+   "image": "/home/csisdl_13/a2/code/data/pcb_dslr/pcb57/rec1.jpg",
+   "height": 3280,
+   "width": 4928,
+   "foreground_share": 0.027008,
+   "inference_seconds": 5.16,
+   "total_seconds": 10.85,
+   "peak_gpu_mem_mb": 4211.38134765625,
+   "timestamp": "2026-11-16T06:55:35.867086+00:00"
+  },
+  {
+   "board_id": "pcb71_rec1",
+   "image": "/home/csisdl_13/a2/code/data/pcb_dslr/pcb71/rec1.jpg",
+   "height": 3280,
+   "width": 4928,
+   "foreground_share": 0.016386,
+   "inference_seconds": 0.78,
+   "total_seconds": 7.88,
+   "peak_gpu_mem_mb": 4137.14794921875,
+   "timestamp": "2026-11-16T06:55:43.747947+00:00"
+  },
+  {
+   "board_id": "pcb85_rec1",
+   "image": "/home/csisdl_13/a2/code/data/pcb_dslr/pcb85/rec1.jpg",
+   "height": 3280,
+   "width": 4928,
+   "foreground_share": 0.051933,
+   "inference_seconds": 17.68,
+   "total_seconds": 27.85,
+   "peak_gpu_mem_mb": 6053.10009765625,
+   "timestamp": "2026-11-16T06:56:11.605336+00:00"
+  },
+  {
+   "board_id": "pcb99_rec1",
+   "image": "/home/csisdl_13/a2/code/data/pcb_dslr/pcb99/rec1.jpg",
+   "height": 3280,
+   "width": 4928,
+   "foreground_share": 0.057395,
+   "inference_seconds": 10.95,
+   "total_seconds": 21.09,
+   "peak_gpu_mem_mb": 5271.607421875,
+   "timestamp": "2026-11-16T06:56:32.700117+00:00"
+  },
+  {
+   "board_id": "pcb113_rec1",
+   "image": "/home/csisdl_13/a2/code/data/pcb_dslr/pcb113/rec1.jpg",
+   "height": 3280,
+   "width": 4928,
+   "foreground_share": 0.012262,
+   "inference_seconds": 2.41,
+   "total_seconds": 10.0,
+   "peak_gpu_mem_mb": 3809.14794921875,
+   "timestamp": "2026-11-16T06:56:42.706002+00:00"
+  },
+  {
+   "board_id": "pcb127_rec1",
+   "image": "/home/csisdl_13/a2/code/data/pcb_dslr/pcb127/rec1.jpg",
+   "height": 3280,
+   "width": 4928,
+   "foreground_share": 0.087935,
+   "inference_seconds": 14.69,
+   "total_seconds": 24.7,
+   "peak_gpu_mem_mb": 5406.50634765625,
+   "timestamp": "2026-11-16T06:57:07.405445+00:00"
+  },
+  {
+   "board_id": "pcb141_rec1",
+   "image": "/home/csisdl_13/a2/code/data/pcb_dslr/pcb141/rec1.jpg",
+   "height": 3280,
+   "width": 4928,
+   "foreground_share": 0.086585,
+   "inference_seconds": 3.85,
+   "total_seconds": 14.92,
+   "peak_gpu_mem_mb": 4112.02685546875,
+   "timestamp": "2026-11-16T06:57:22.329883+00:00"
+  },
+  {
+   "board_id": "pcb155_rec1",
+   "image": "/home/csisdl_13/a2/code/data/pcb_dslr/pcb155/rec1.jpg",
+   "height": 3280,
+   "width": 4928,
+   "foreground_share": 0.045707,
+   "inference_seconds": 9.12,
+   "total_seconds": 17.74,
+   "peak_gpu_mem_mb": 5409.91845703125,
+   "timestamp": "2026-11-16T06:57:40.076908+00:00"
+  }
+ ]
+}

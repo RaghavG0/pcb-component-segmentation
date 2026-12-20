@@ -1,0 +1,620 @@
+{
+ "board_id": "pcb1_rec1",
+ "image": "/home/csisdl_13/a2/code/data/pcb_dslr/pcb1/rec1.jpg",
+ "height": 3280,
+ "width": 4928,
+ "inference_scale": 0.75,
+ "threshold": 0.45,
+ "foreground_share": 0.091538,
+ "per_class": {
+  "J": {
+   "pixels": 491761,
+   "share": 0.030424,
+   "mean_conf": 0.7435
+  },
+  "U": {
+   "pixels": 374358,
+   "share": 0.02316,
+   "mean_conf": 0.7526
+  },
+  "P": {
+   "pixels": 222952,
+   "share": 0.013793,
+   "mean_conf": 0.8588
+  },
+  "C": {
+   "pixels": 184861,
+   "share": 0.011437,
+   "mean_conf": 0.8062
+  },
+  "TP": {
+   "pixels": 102492,
+   "share": 0.006341,
+   "mean_conf": 0.8998
+  },
+  "L": {
+   "pixels": 41049,
+   "share": 0.00254,
+   "mean_conf": 0.8573
+  },
+  "R": {
+   "pixels": 32759,
+   "share": 0.002027,
+   "mean_conf": 0.7108
+  },
+  "Q": {
+   "pixels": 16279,
+   "share": 0.001007,
+   "mean_conf": 0.7075
+  },
+  "JP": {
+   "pixels": 5751,
+   "share": 0.000356,
+   "mean_conf": 0.8381
+  },
+  "LED": {
+   "pixels": 5417,
+   "share": 0.000335,
+   "mean_conf": 0.5816
+  },
+  "FB": {
+   "pixels": 833,
+   "share": 5.2e-05,
+   "mean_conf": 0.6469
+  },
+  "RN": {
+   "pixels": 805,
+   "share": 5e-05,
+   "mean_conf": 0.6399
+  },
+  "D": {
+   "pixels": 294,
+   "share": 1.8e-05,
+   "mean_conf": 0.6618
+  }
+ },
+ "confidence_histogram_0_1_10bins": [
+  12389415,
+  695369,
+  603946,
+  790312,
+  472829,
+  262344,
+  199385,
+  107872,
+  98400,
+  240999
+ ],
+ "gradcam": [
+  {
+   "class": "R",
+   "layer": "backbone.stages_2",
+   "score_fn": "mean over predicted class-c pixels of sum_q softmax(cls_q)[c] * sigmoid(mask_q)",
+   "tiles": [
+    {
+     "tile_xyxy_at_inference_scale": [
+      768,
+      0,
+      1792,
+      1024
+     ],
+     "target_value": 0.7249,
+     "region_px": 2959
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      1536,
+      0,
+      2560,
+      1024
+     ],
+     "target_value": 0.7855,
+     "region_px": 5554
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2304,
+      0,
+      3328,
+      1024
+     ],
+     "target_value": 0.7136,
+     "region_px": 4403
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2672,
+      0,
+      3696,
+      1024
+     ],
+     "target_value": 0.7928,
+     "region_px": 2491
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      768,
+      768,
+      1792,
+      1792
+     ],
+     "target_value": 0.7451,
+     "region_px": 4144
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      1536,
+      768,
+      2560,
+      1792
+     ],
+     "target_value": 0.7507,
+     "region_px": 3383
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2304,
+      768,
+      3328,
+      1792
+     ],
+     "target_value": 0.635,
+     "region_px": 3121
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2672,
+      768,
+      3696,
+      1792
+     ],
+     "target_value": 0.5709,
+     "region_px": 1777
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      768,
+      1436,
+      1792,
+      2460
+     ],
+     "target_value": 0.532,
+     "region_px": 1690
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      1536,
+      1436,
+      2560,
+      2460
+     ],
+     "target_value": 0.7323,
+     "region_px": 1882
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2304,
+      1436,
+      3328,
+      2460
+     ],
+     "target_value": 0.7046,
+     "region_px": 2237
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2672,
+      1436,
+      3696,
+      2460
+     ],
+     "target_value": 0.7802,
+     "region_px": 1342
+    }
+   ],
+   "mean_cam_inside_region": 0.1744,
+   "mean_cam_board": 0.0382
+  },
+  {
+   "class": "C",
+   "layer": "backbone.stages_2",
+   "score_fn": "mean over predicted class-c pixels of sum_q softmax(cls_q)[c] * sigmoid(mask_q)",
+   "tiles": [
+    {
+     "tile_xyxy_at_inference_scale": [
+      768,
+      0,
+      1792,
+      1024
+     ],
+     "target_value": 0.7698,
+     "region_px": 9520
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      1536,
+      0,
+      2560,
+      1024
+     ],
+     "target_value": 0.6292,
+     "region_px": 23876
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2304,
+      0,
+      3328,
+      1024
+     ],
+     "target_value": 1.1197,
+     "region_px": 47177
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2672,
+      0,
+      3696,
+      1024
+     ],
+     "target_value": 0.9883,
+     "region_px": 23793
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      768,
+      768,
+      1792,
+      1792
+     ],
+     "target_value": 0.6157,
+     "region_px": 10327
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      1536,
+      768,
+      2560,
+      1792
+     ],
+     "target_value": 0.508,
+     "region_px": 19911
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2304,
+      768,
+      3328,
+      1792
+     ],
+     "target_value": 0.7425,
+     "region_px": 23615
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2672,
+      768,
+      3696,
+      1792
+     ],
+     "target_value": 0.6633,
+     "region_px": 12360
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      768,
+      1436,
+      1792,
+      2460
+     ],
+     "target_value": 0.8956,
+     "region_px": 2833
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      1536,
+      1436,
+      2560,
+      2460
+     ],
+     "target_value": 0.7631,
+     "region_px": 16269
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2304,
+      1436,
+      3328,
+      2460
+     ],
+     "target_value": 0.6347,
+     "region_px": 20275
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2672,
+      1436,
+      3696,
+      2460
+     ],
+     "target_value": 0.6795,
+     "region_px": 9756
+    }
+   ],
+   "mean_cam_inside_region": 0.263,
+   "mean_cam_board": 0.0483
+  },
+  {
+   "class": "U",
+   "layer": "backbone.stages_2",
+   "score_fn": "mean over predicted class-c pixels of sum_q softmax(cls_q)[c] * sigmoid(mask_q)",
+   "tiles": [
+    {
+     "tile_xyxy_at_inference_scale": [
+      768,
+      0,
+      1792,
+      1024
+     ],
+     "target_value": 0.9215,
+     "region_px": 48087
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      1536,
+      0,
+      2560,
+      1024
+     ],
+     "target_value": 0.9909,
+     "region_px": 34496
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2304,
+      0,
+      3328,
+      1024
+     ],
+     "target_value": 0.7911,
+     "region_px": 53171
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2672,
+      0,
+      3696,
+      1024
+     ],
+     "target_value": 0.9096,
+     "region_px": 47076
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      768,
+      768,
+      1792,
+      1792
+     ],
+     "target_value": 0.3737,
+     "region_px": 59454
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      1536,
+      768,
+      2560,
+      1792
+     ],
+     "target_value": 0.7875,
+     "region_px": 55226
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2304,
+      768,
+      3328,
+      1792
+     ],
+     "target_value": 0.5121,
+     "region_px": 62537
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2672,
+      768,
+      3696,
+      1792
+     ],
+     "target_value": 0.4379,
+     "region_px": 58762
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      768,
+      1436,
+      1792,
+      2460
+     ],
+     "target_value": 0.968,
+     "region_px": 9508
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      1536,
+      1436,
+      2560,
+      2460
+     ],
+     "target_value": 1.1263,
+     "region_px": 10604
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2304,
+      1436,
+      3328,
+      2460
+     ],
+     "target_value": 0.9697,
+     "region_px": 25061
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2672,
+      1436,
+      3696,
+      2460
+     ],
+     "target_value": 1.1329,
+     "region_px": 21640
+    }
+   ],
+   "mean_cam_inside_region": 0.0882,
+   "mean_cam_board": 0.0449
+  },
+  {
+   "class": "J",
+   "layer": "backbone.stages_2",
+   "score_fn": "mean over predicted class-c pixels of sum_q softmax(cls_q)[c] * sigmoid(mask_q)",
+   "tiles": [
+    {
+     "tile_xyxy_at_inference_scale": [
+      0,
+      0,
+      1024,
+      1024
+     ],
+     "target_value": 0.6185,
+     "region_px": 59093
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      768,
+      0,
+      1792,
+      1024
+     ],
+     "target_value": 1.0327,
+     "region_px": 68433
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      1536,
+      0,
+      2560,
+      1024
+     ],
+     "target_value": 0.8544,
+     "region_px": 37504
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2304,
+      0,
+      3328,
+      1024
+     ],
+     "target_value": 0.4249,
+     "region_px": 93991
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2672,
+      0,
+      3696,
+      1024
+     ],
+     "target_value": 0.9823,
+     "region_px": 72699
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      768,
+      768,
+      1792,
+      1792
+     ],
+     "target_value": 0.7055,
+     "region_px": 27598
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      1536,
+      768,
+      2560,
+      1792
+     ],
+     "target_value": 0.6454,
+     "region_px": 15876
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2304,
+      768,
+      3328,
+      1792
+     ],
+     "target_value": 0.3618,
+     "region_px": 16436
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2672,
+      768,
+      3696,
+      1792
+     ],
+     "target_value": 0.845,
+     "region_px": 16436
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      768,
+      1436,
+      1792,
+      2460
+     ],
+     "target_value": 1.0224,
+     "region_px": 1896
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      1536,
+      1436,
+      2560,
+      2460
+     ],
+     "target_value": 0.3764,
+     "region_px": 6971
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2304,
+      1436,
+      3328,
+      2460
+     ],
+     "target_value": 0.6721,
+     "region_px": 7914
+    },
+    {
+     "tile_xyxy_at_inference_scale": [
+      2672,
+      1436,
+      3696,
+      2460
+     ],
+     "target_value": 0.5092,
+     "region_px": 7914
+    }
+   ],
+   "mean_cam_inside_region": 0.1095,
+   "mean_cam_board": 0.0263
+  }
+ ],
+ "inference_seconds": 7.57,
+ "total_seconds": 37.33,
+ "peak_gpu_mem_mb": 5616.609375,
+ "timestamp": "2026-11-16T06:54:58.045910+00:00"
+}

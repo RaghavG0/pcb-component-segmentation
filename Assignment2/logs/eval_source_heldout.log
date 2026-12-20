@@ -1,0 +1,9 @@
+val_clean {'tiles': 57, 'instances': 963}
+test_clean {'tiles': 330, 'instances': 4441}
+a1_yolo11n val_clean C1 0.4453 C2 0.6812 instF1 0.7517 AP50 0.4697 {'small': 0.7243, 'medium': 0.5886, 'large': 0.6918} BF 0.793 38s
+a1_yolo11n test_clean C1 0.1448 C2 0.3209 instF1 0.3787 AP50 0.1475 {'small': 0.7398, 'medium': 0.4993, 'large': 0.2808} BF 0.8679 170s
+m2f_vanilla val_clean C1 0.4463 C2 0.5756 instF1 0.6416 AP50 0.3776 {'small': 0.634, 'medium': 0.6, 'large': 0.589} BF 0.6666 427s
+m2f_vanilla test_clean C1 0.2304 C2 0.2447 instF1 0.2755 AP50 0.1522 {'small': 0.6632, 'medium': 0.5715, 'large': 0.3238} BF 0.7585 3158s
+m2f_qsel val_clean C1 0.4848 C2 0.6913 instF1 0.7373 AP50 0.5536 {'small': 0.7243, 'medium': 0.5257, 'large': 0.6918} BF 0.6662 182s
+m2f_qsel test_clean C1 0.2317 C2 0.3372 instF1 0.3940 AP50 0.1670 {'small': 0.7035, 'medium': 0.494, 'large': 0.2489} BF 0.7957 1394s
+m2f_pcb val_clean C1 0.5333 C2 0.7004 instF1 0.7500 AP50 0.5515 {'small': 0.7305, 'medium': 0.6514, 'large': 0.6712} BF 0.6585 351s

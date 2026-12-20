@@ -1,0 +1,13 @@
+{'semantic': {'tau': 0.45, 'f1_macro': 0.7268089972552394, 'miou': 0.5891571031181234, 'precision_macro': 0.7928793325797324, 'recall_macro': 0.7147835984716219, 'C1': 0.6923960237209604}, 'instance': {'tau': 0.35, 'f1': 0.8521426738516807, 'precision': 0.8864922584089696, 'recall': 0.8203557312252965, 'f1_macro': 0.7768803490282669, 'AP50': 0.7667860028301806, 'mAP50_95': 0.5820694064323992, 'matched_iou': 0.8333299062611018, 'matched_dice': 0.9068339585254341, 'C2': 0.8308035060963057}, 'sec_per_tile': 0.046673569842436466, 'run_id': 'a1_yolo11n', 'params_total': 2863483, 'checkpoint': '../Assignment1/checkpoints/best_segment.ckpt'}
+pcb1_rec1 165 instances
+pcb15_rec1 62 instances
+pcb29_rec1 325 instances
+pcb43_rec1 86 instances
+pcb57_rec1 49 instances
+pcb71_rec1 64 instances
+pcb85_rec1 193 instances
+pcb99_rec1 205 instances
+pcb113_rec1 48 instances
+pcb127_rec1 121 instances
+pcb141_rec1 167 instances
+pcb155_rec1 127 instances

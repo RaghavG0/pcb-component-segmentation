@@ -1,0 +1,13 @@
+model m2f_pcb params=19,296,964 t*=0.5 scale=0.75 boards=12 device=cpu
+pcb1_rec1: 549 instances in 145.33s
+pcb15_rec1: 181 instances in 146.78s
+pcb29_rec1: 515 instances in 147.48s
+pcb43_rec1: 271 instances in 140.57s
+pcb57_rec1: 173 instances in 135.28s
+pcb71_rec1: 116 instances in 136.68s
+pcb85_rec1: 576 instances in 175.47s
+pcb99_rec1: 388 instances in 146.29s
+pcb113_rec1: 72 instances in 140.52s
+pcb127_rec1: 405 instances in 152.39s
+pcb141_rec1: 213 instances in 140.96s
+pcb155_rec1: 416 instances in 147.18s

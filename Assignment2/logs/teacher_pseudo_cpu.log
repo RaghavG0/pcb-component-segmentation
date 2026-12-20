@@ -1,0 +1,12 @@
+pcb1_rec1 {'detections': 657, 'instances': 317, 'sam_missing': 0, 'ignored_px': 555023, 'per_class': {'J': 23, 'U': 20, 'C': 250, 'LED': 5, 'R': 7, 'RN': 3, 'D': 5, 'TP': 2, 'L': 1, 'Q': 1}, 'seconds': 127.8}
+pcb15_rec1 {'detections': 257, 'instances': 144, 'sam_missing': 0, 'ignored_px': 101679, 'per_class': {'U': 30, 'LED': 4, 'RN': 40, 'J': 3, 'R': 11, 'C': 54, 'TP': 2}, 'seconds': 85.2}
+pcb29_rec1 {'detections': 727, 'instances': 368, 'sam_missing': 0, 'ignored_px': 274944, 'per_class': {'U': 7, 'RN': 12, 'L': 1, 'R': 249, 'C': 85, 'P': 2, 'Q': 3, 'J': 4, 'D': 1, 'TP': 1, 'JP': 1, 'CR': 1, 'SW': 1}, 'seconds': 137.9}
+pcb43_rec1 {'detections': 485, 'instances': 256, 'sam_missing': 0, 'ignored_px': 261186, 'per_class': {'Q': 14, 'U': 12, 'J': 14, 'C': 181, 'R': 27, 'TP': 2, 'P': 2, 'LED': 1, 'RN': 1, 'D': 1, 'L': 1}, 'seconds': 100.6}
+pcb57_rec1 {'detections': 220, 'instances': 148, 'sam_missing': 0, 'ignored_px': 31435, 'per_class': {'U': 10, 'RN': 20, 'R': 23, 'C': 90, 'P': 1, 'TP': 3, 'LED': 1}, 'seconds': 52.0}
+pcb71_rec1 {'detections': 188, 'instances': 117, 'sam_missing': 0, 'ignored_px': 17532, 'per_class': {'C': 105, 'U': 1, 'RN': 2, 'R': 7, 'LED': 1, 'J': 1}, 'seconds': 62.3}
+pcb85_rec1 {'detections': 1047, 'instances': 557, 'sam_missing': 0, 'ignored_px': 173916, 'per_class': {'U': 30, 'J': 5, 'R': 35, 'C': 448, 'RN': 9, 'LED': 2, 'Q': 22, 'IC': 2, 'L': 2, 'F': 1, 'D': 1}, 'seconds': 191.2}
+pcb99_rec1 {'detections': 616, 'instances': 277, 'sam_missing': 1, 'ignored_px': 1291162, 'per_class': {'U': 19, 'RN': 64, 'C': 94, 'BTN': 2, 'R': 91, 'L': 2, 'J': 3, 'LED': 1, 'Q': 1}, 'seconds': 134.7}
+pcb113_rec1 {'detections': 129, 'instances': 64, 'sam_missing': 0, 'ignored_px': 35218, 'per_class': {'C': 43, 'R': 14, 'RN': 3, 'P': 2, 'Q': 2}, 'seconds': 58.1}
+pcb127_rec1 {'detections': 464, 'instances': 210, 'sam_missing': 0, 'ignored_px': 220104, 'per_class': {'U': 14, 'RN': 34, 'C': 85, 'J': 4, 'R': 67, 'JP': 1, 'IC': 1, 'P': 2, 'Q': 2}, 'seconds': 114.8}
+pcb141_rec1 {'detections': 246, 'instances': 147, 'sam_missing': 0, 'ignored_px': 246060, 'per_class': {'U': 18, 'C': 65, 'LED': 5, 'L': 4, 'Q': 10, 'J': 10, 'R': 30, 'RN': 3, 'D': 1, 'TP': 1}, 'seconds': 94.8}
+pcb155_rec1 {'detections': 611, 'instances': 280, 'sam_missing': 0, 'ignored_px': 291123, 'per_class': {'U': 14, 'Q': 5, 'C': 166, 'RN': 5, 'R': 80, 'J': 3, 'TP': 3, 'D': 2, 'SW': 1, 'L': 1}, 'seconds': 131.2}

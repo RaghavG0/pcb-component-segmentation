@@ -1,0 +1,649 @@
+{
+ "definition": {
+  "offboard": "predicted component pixels / instance centroids outside the official whole-board mask rec<M>-mask.png",
+  "ic_sem_covered": "official IC box (rotated rect) with >= 50 % of its pixels predicted as U or IC",
+  "ic_inst_iou50": "official IC box matched by a U or IC instance with mask-vs-box IoU >= 0.5",
+  "note": "human annotations used only as a proxy check after all decisions were frozen; IC boxes do not cover every chip and are boxes, not masks"
+ },
+ "boards": [
+  "pcb1_rec1",
+  "pcb15_rec1",
+  "pcb29_rec1",
+  "pcb43_rec1",
+  "pcb57_rec1",
+  "pcb71_rec1",
+  "pcb85_rec1",
+  "pcb99_rec1",
+  "pcb113_rec1",
+  "pcb127_rec1",
+  "pcb141_rec1",
+  "pcb155_rec1"
+ ],
+ "models": {
+  "a1_yolo11n": {
+   "total": {
+    "component_px": 36706469,
+    "offboard_px": 28594262,
+    "instances": 1612,
+    "offboard_instances": 34,
+    "ic_boxes": 161,
+    "ic_sem_covered": 118,
+    "ic_inst_iou50": 118,
+    "offboard_px_share": 0.779,
+    "offboard_instance_share": 0.0211,
+    "ic_sem_recall": 0.7329,
+    "ic_inst_recall_iou50": 0.7329
+   },
+   "per_board": {
+    "pcb1_rec1": {
+     "component_px": 3874957,
+     "offboard_px": 2387595,
+     "instances": 165,
+     "offboard_instances": 3,
+     "ic_boxes": 23,
+     "ic_sem_covered": 14,
+     "ic_inst_iou50": 14
+    },
+    "pcb15_rec1": {
+     "component_px": 3889405,
+     "offboard_px": 3477856,
+     "instances": 62,
+     "offboard_instances": 4,
+     "ic_boxes": 30,
+     "ic_sem_covered": 30,
+     "ic_inst_iou50": 30
+    },
+    "pcb29_rec1": {
+     "component_px": 2628213,
+     "offboard_px": 1772427,
+     "instances": 325,
+     "offboard_instances": 2,
+     "ic_boxes": 9,
+     "ic_sem_covered": 4,
+     "ic_inst_iou50": 4
+    },
+    "pcb43_rec1": {
+     "component_px": 2571413,
+     "offboard_px": 1998761,
+     "instances": 86,
+     "offboard_instances": 3,
+     "ic_boxes": 16,
+     "ic_sem_covered": 10,
+     "ic_inst_iou50": 10
+    },
+    "pcb57_rec1": {
+     "component_px": 2511947,
+     "offboard_px": 2308346,
+     "instances": 49,
+     "offboard_instances": 2,
+     "ic_boxes": 6,
+     "ic_sem_covered": 4,
+     "ic_inst_iou50": 4
+    },
+    "pcb71_rec1": {
+     "component_px": 2269042,
+     "offboard_px": 2150021,
+     "instances": 64,
+     "offboard_instances": 2,
+     "ic_boxes": 2,
+     "ic_sem_covered": 1,
+     "ic_inst_iou50": 1
+    },
+    "pcb85_rec1": {
+     "component_px": 4743354,
+     "offboard_px": 3900242,
+     "instances": 193,
+     "offboard_instances": 6,
+     "ic_boxes": 21,
+     "ic_sem_covered": 18,
+     "ic_inst_iou50": 18
+    },
+    "pcb99_rec1": {
+     "component_px": 3706636,
+     "offboard_px": 2742517,
+     "instances": 205,
+     "offboard_instances": 3,
+     "ic_boxes": 12,
+     "ic_sem_covered": 11,
+     "ic_inst_iou50": 11
+    },
+    "pcb113_rec1": {
+     "component_px": 3570849,
+     "offboard_px": 3512239,
+     "instances": 48,
+     "offboard_instances": 4,
+     "ic_boxes": 5,
+     "ic_sem_covered": 1,
+     "ic_inst_iou50": 1
+    },
+    "pcb127_rec1": {
+     "component_px": 769524,
+     "offboard_px": 9727,
+     "instances": 121,
+     "offboard_instances": 0,
+     "ic_boxes": 15,
+     "ic_sem_covered": 9,
+     "ic_inst_iou50": 9
+    },
+    "pcb141_rec1": {
+     "component_px": 3439823,
+     "offboard_px": 2190909,
+     "instances": 167,
+     "offboard_instances": 3,
+     "ic_boxes": 9,
+     "ic_sem_covered": 6,
+     "ic_inst_iou50": 6
+    },
+    "pcb155_rec1": {
+     "component_px": 2731306,
+     "offboard_px": 2143622,
+     "instances": 127,
+     "offboard_instances": 2,
+     "ic_boxes": 13,
+     "ic_sem_covered": 10,
+     "ic_inst_iou50": 10
+    }
+   }
+  },
+  "m2f_vanilla": {
+   "total": {
+    "component_px": 11475896,
+    "offboard_px": 1668098,
+    "instances": 5583,
+    "offboard_instances": 19,
+    "ic_boxes": 161,
+    "ic_sem_covered": 130,
+    "ic_inst_iou50": 118,
+    "offboard_px_share": 0.1454,
+    "offboard_instance_share": 0.0034,
+    "ic_sem_recall": 0.8075,
+    "ic_inst_recall_iou50": 0.7329
+   },
+   "per_board": {
+    "pcb1_rec1": {
+     "component_px": 1855578,
+     "offboard_px": 317483,
+     "instances": 758,
+     "offboard_instances": 3,
+     "ic_boxes": 23,
+     "ic_sem_covered": 20,
+     "ic_inst_iou50": 19
+    },
+    "pcb15_rec1": {
+     "component_px": 516192,
+     "offboard_px": 479,
+     "instances": 305,
+     "offboard_instances": 0,
+     "ic_boxes": 30,
+     "ic_sem_covered": 21,
+     "ic_inst_iou50": 20
+    },
+    "pcb29_rec1": {
+     "component_px": 1072767,
+     "offboard_px": 192028,
+     "instances": 709,
+     "offboard_instances": 0,
+     "ic_boxes": 9,
+     "ic_sem_covered": 6,
+     "ic_inst_iou50": 6
+    },
+    "pcb43_rec1": {
+     "component_px": 1184368,
+     "offboard_px": 440605,
+     "instances": 403,
+     "offboard_instances": 1,
+     "ic_boxes": 16,
+     "ic_sem_covered": 11,
+     "ic_inst_iou50": 10
+    },
+    "pcb57_rec1": {
+     "component_px": 539657,
+     "offboard_px": 265369,
+     "instances": 198,
+     "offboard_instances": 1,
+     "ic_boxes": 6,
+     "ic_sem_covered": 6,
+     "ic_inst_iou50": 5
+    },
+    "pcb71_rec1": {
+     "component_px": 485673,
+     "offboard_px": 353157,
+     "instances": 244,
+     "offboard_instances": 1,
+     "ic_boxes": 2,
+     "ic_sem_covered": 2,
+     "ic_inst_iou50": 2
+    },
+    "pcb85_rec1": {
+     "component_px": 899182,
+     "offboard_px": 12898,
+     "instances": 779,
+     "offboard_instances": 7,
+     "ic_boxes": 21,
+     "ic_sem_covered": 18,
+     "ic_inst_iou50": 12
+    },
+    "pcb99_rec1": {
+     "component_px": 937687,
+     "offboard_px": 11723,
+     "instances": 589,
+     "offboard_instances": 1,
+     "ic_boxes": 12,
+     "ic_sem_covered": 10,
+     "ic_inst_iou50": 11
+    },
+    "pcb113_rec1": {
+     "component_px": 170222,
+     "offboard_px": 2843,
+     "instances": 162,
+     "offboard_instances": 2,
+     "ic_boxes": 5,
+     "ic_sem_covered": 4,
+     "ic_inst_iou50": 3
+    },
+    "pcb127_rec1": {
+     "component_px": 1558118,
+     "offboard_px": 4522,
+     "instances": 607,
+     "offboard_instances": 0,
+     "ic_boxes": 15,
+     "ic_sem_covered": 12,
+     "ic_inst_iou50": 12
+    },
+    "pcb141_rec1": {
+     "component_px": 1215920,
+     "offboard_px": 0,
+     "instances": 275,
+     "offboard_instances": 0,
+     "ic_boxes": 9,
+     "ic_sem_covered": 7,
+     "ic_inst_iou50": 6
+    },
+    "pcb155_rec1": {
+     "component_px": 1040532,
+     "offboard_px": 66991,
+     "instances": 554,
+     "offboard_instances": 3,
+     "ic_boxes": 13,
+     "ic_sem_covered": 13,
+     "ic_inst_iou50": 12
+    }
+   }
+  },
+  "m2f_qsel": {
+   "total": {
+    "component_px": 9680400,
+    "offboard_px": 877717,
+    "instances": 2803,
+    "offboard_instances": 2,
+    "ic_boxes": 161,
+    "ic_sem_covered": 107,
+    "ic_inst_iou50": 92,
+    "offboard_px_share": 0.0907,
+    "offboard_instance_share": 0.0007,
+    "ic_sem_recall": 0.6646,
+    "ic_inst_recall_iou50": 0.5714
+   },
+   "per_board": {
+    "pcb1_rec1": {
+     "component_px": 1765558,
+     "offboard_px": 44268,
+     "instances": 375,
+     "offboard_instances": 0,
+     "ic_boxes": 23,
+     "ic_sem_covered": 18,
+     "ic_inst_iou50": 17
+    },
+    "pcb15_rec1": {
+     "component_px": 491189,
+     "offboard_px": 237,
+     "instances": 129,
+     "offboard_instances": 0,
+     "ic_boxes": 30,
+     "ic_sem_covered": 15,
+     "ic_inst_iou50": 12
+    },
+    "pcb29_rec1": {
+     "component_px": 827477,
+     "offboard_px": 81461,
+     "instances": 385,
+     "offboard_instances": 0,
+     "ic_boxes": 9,
+     "ic_sem_covered": 7,
+     "ic_inst_iou50": 5
+    },
+    "pcb43_rec1": {
+     "component_px": 649478,
+     "offboard_px": 8184,
+     "instances": 181,
+     "offboard_instances": 0,
+     "ic_boxes": 16,
+     "ic_sem_covered": 10,
+     "ic_inst_iou50": 7
+    },
+    "pcb57_rec1": {
+     "component_px": 356166,
+     "offboard_px": 63678,
+     "instances": 125,
+     "offboard_instances": 0,
+     "ic_boxes": 6,
+     "ic_sem_covered": 5,
+     "ic_inst_iou50": 5
+    },
+    "pcb71_rec1": {
+     "component_px": 192397,
+     "offboard_px": 40462,
+     "instances": 107,
+     "offboard_instances": 0,
+     "ic_boxes": 2,
+     "ic_sem_covered": 2,
+     "ic_inst_iou50": 2
+    },
+    "pcb85_rec1": {
+     "component_px": 641658,
+     "offboard_px": 1173,
+     "instances": 369,
+     "offboard_instances": 2,
+     "ic_boxes": 21,
+     "ic_sem_covered": 10,
+     "ic_inst_iou50": 7
+    },
+    "pcb99_rec1": {
+     "component_px": 1108838,
+     "offboard_px": 308229,
+     "instances": 285,
+     "offboard_instances": 0,
+     "ic_boxes": 12,
+     "ic_sem_covered": 8,
+     "ic_inst_iou50": 6
+    },
+    "pcb113_rec1": {
+     "component_px": 537552,
+     "offboard_px": 322003,
+     "instances": 79,
+     "offboard_instances": 0,
+     "ic_boxes": 5,
+     "ic_sem_covered": 4,
+     "ic_inst_iou50": 4
+    },
+    "pcb127_rec1": {
+     "component_px": 1263633,
+     "offboard_px": 3154,
+     "instances": 278,
+     "offboard_instances": 0,
+     "ic_boxes": 15,
+     "ic_sem_covered": 10,
+     "ic_inst_iou50": 11
+    },
+    "pcb141_rec1": {
+     "component_px": 1057278,
+     "offboard_px": 0,
+     "instances": 171,
+     "offboard_instances": 0,
+     "ic_boxes": 9,
+     "ic_sem_covered": 6,
+     "ic_inst_iou50": 4
+    },
+    "pcb155_rec1": {
+     "component_px": 789176,
+     "offboard_px": 4868,
+     "instances": 319,
+     "offboard_instances": 0,
+     "ic_boxes": 13,
+     "ic_sem_covered": 12,
+     "ic_inst_iou50": 12
+    }
+   }
+  },
+  "m2f_pcb": {
+   "total": {
+    "component_px": 9930644,
+    "offboard_px": 746360,
+    "instances": 3844,
+    "offboard_instances": 1,
+    "ic_boxes": 161,
+    "ic_sem_covered": 136,
+    "ic_inst_iou50": 134,
+    "offboard_px_share": 0.0752,
+    "offboard_instance_share": 0.0003,
+    "ic_sem_recall": 0.8447,
+    "ic_inst_recall_iou50": 0.8323
+   },
+   "per_board": {
+    "pcb1_rec1": {
+     "component_px": 1479611,
+     "offboard_px": 108437,
+     "instances": 548,
+     "offboard_instances": 0,
+     "ic_boxes": 23,
+     "ic_sem_covered": 23,
+     "ic_inst_iou50": 23
+    },
+    "pcb15_rec1": {
+     "component_px": 580398,
+     "offboard_px": 90,
+     "instances": 178,
+     "offboard_instances": 0,
+     "ic_boxes": 30,
+     "ic_sem_covered": 25,
+     "ic_inst_iou50": 21
+    },
+    "pcb29_rec1": {
+     "component_px": 873561,
+     "offboard_px": 133802,
+     "instances": 501,
+     "offboard_instances": 0,
+     "ic_boxes": 9,
+     "ic_sem_covered": 8,
+     "ic_inst_iou50": 8
+    },
+    "pcb43_rec1": {
+     "component_px": 770594,
+     "offboard_px": 141414,
+     "instances": 260,
+     "offboard_instances": 0,
+     "ic_boxes": 16,
+     "ic_sem_covered": 7,
+     "ic_inst_iou50": 8
+    },
+    "pcb57_rec1": {
+     "component_px": 436555,
+     "offboard_px": 156043,
+     "instances": 170,
+     "offboard_instances": 0,
+     "ic_boxes": 6,
+     "ic_sem_covered": 6,
+     "ic_inst_iou50": 6
+    },
+    "pcb71_rec1": {
+     "component_px": 264854,
+     "offboard_px": 143506,
+     "instances": 113,
+     "offboard_instances": 0,
+     "ic_boxes": 2,
+     "ic_sem_covered": 2,
+     "ic_inst_iou50": 2
+    },
+    "pcb85_rec1": {
+     "component_px": 839443,
+     "offboard_px": 47746,
+     "instances": 589,
+     "offboard_instances": 0,
+     "ic_boxes": 21,
+     "ic_sem_covered": 15,
+     "ic_inst_iou50": 14
+    },
+    "pcb99_rec1": {
+     "component_px": 927716,
+     "offboard_px": 2204,
+     "instances": 392,
+     "offboard_instances": 0,
+     "ic_boxes": 12,
+     "ic_sem_covered": 10,
+     "ic_inst_iou50": 10
+    },
+    "pcb113_rec1": {
+     "component_px": 198205,
+     "offboard_px": 183,
+     "instances": 74,
+     "offboard_instances": 0,
+     "ic_boxes": 5,
+     "ic_sem_covered": 4,
+     "ic_inst_iou50": 5
+    },
+    "pcb127_rec1": {
+     "component_px": 1421364,
+     "offboard_px": 7189,
+     "instances": 403,
+     "offboard_instances": 0,
+     "ic_boxes": 15,
+     "ic_sem_covered": 14,
+     "ic_inst_iou50": 15
+    },
+    "pcb141_rec1": {
+     "component_px": 1399543,
+     "offboard_px": 79,
+     "instances": 210,
+     "offboard_instances": 1,
+     "ic_boxes": 9,
+     "ic_sem_covered": 9,
+     "ic_inst_iou50": 9
+    },
+    "pcb155_rec1": {
+     "component_px": 738800,
+     "offboard_px": 5667,
+     "instances": 406,
+     "offboard_instances": 0,
+     "ic_boxes": 13,
+     "ic_sem_covered": 13,
+     "ic_inst_iou50": 13
+    }
+   }
+  },
+  "teacher (teacher-repro-1.0)": {
+   "total": {
+    "component_px": 6413023,
+    "offboard_px": 11341,
+    "instances": 2885,
+    "offboard_instances": 0,
+    "ic_boxes": 161,
+    "ic_sem_covered": 109,
+    "ic_inst_iou50": 109,
+    "offboard_px_share": 0.0018,
+    "offboard_instance_share": 0.0,
+    "ic_sem_recall": 0.677,
+    "ic_inst_recall_iou50": 0.677
+   },
+   "per_board": {
+    "pcb1_rec1": {
+     "component_px": 1054412,
+     "offboard_px": 3221,
+     "instances": 317,
+     "offboard_instances": 0,
+     "ic_boxes": 23,
+     "ic_sem_covered": 13,
+     "ic_inst_iou50": 13
+    },
+    "pcb15_rec1": {
+     "component_px": 366426,
+     "offboard_px": 0,
+     "instances": 144,
+     "offboard_instances": 0,
+     "ic_boxes": 30,
+     "ic_sem_covered": 22,
+     "ic_inst_iou50": 22
+    },
+    "pcb29_rec1": {
+     "component_px": 410581,
+     "offboard_px": 511,
+     "instances": 368,
+     "offboard_instances": 0,
+     "ic_boxes": 9,
+     "ic_sem_covered": 4,
+     "ic_inst_iou50": 4
+    },
+    "pcb43_rec1": {
+     "component_px": 595617,
+     "offboard_px": 6599,
+     "instances": 256,
+     "offboard_instances": 0,
+     "ic_boxes": 16,
+     "ic_sem_covered": 8,
+     "ic_inst_iou50": 8
+    },
+    "pcb57_rec1": {
+     "component_px": 270178,
+     "offboard_px": 36,
+     "instances": 148,
+     "offboard_instances": 0,
+     "ic_boxes": 6,
+     "ic_sem_covered": 6,
+     "ic_inst_iou50": 6
+    },
+    "pcb71_rec1": {
+     "component_px": 76846,
+     "offboard_px": 0,
+     "instances": 117,
+     "offboard_instances": 0,
+     "ic_boxes": 2,
+     "ic_sem_covered": 1,
+     "ic_inst_iou50": 1
+    },
+    "pcb85_rec1": {
+     "component_px": 725479,
+     "offboard_px": 125,
+     "instances": 557,
+     "offboard_instances": 0,
+     "ic_boxes": 21,
+     "ic_sem_covered": 20,
+     "ic_inst_iou50": 20
+    },
+    "pcb99_rec1": {
+     "component_px": 526324,
+     "offboard_px": 153,
+     "instances": 277,
+     "offboard_instances": 0,
+     "ic_boxes": 12,
+     "ic_sem_covered": 9,
+     "ic_inst_iou50": 9
+    },
+    "pcb113_rec1": {
+     "component_px": 29648,
+     "offboard_px": 15,
+     "instances": 64,
+     "offboard_instances": 0,
+     "ic_boxes": 5,
+     "ic_sem_covered": 0,
+     "ic_inst_iou50": 0
+    },
+    "pcb127_rec1": {
+     "component_px": 550773,
+     "offboard_px": 262,
+     "instances": 210,
+     "offboard_instances": 0,
+     "ic_boxes": 15,
+     "ic_sem_covered": 9,
+     "ic_inst_iou50": 9
+    },
+    "pcb141_rec1": {
+     "component_px": 1441634,
+     "offboard_px": 0,
+     "instances": 147,
+     "offboard_instances": 0,
+     "ic_boxes": 9,
+     "ic_sem_covered": 6,
+     "ic_inst_iou50": 6
+    },
+    "pcb155_rec1": {
+     "component_px": 365105,
+     "offboard_px": 419,
+     "instances": 280,
+     "offboard_instances": 0,
+     "ic_boxes": 13,
+     "ic_sem_covered": 11,
+     "ic_inst_iou50": 11
+    }
+   }
+  }
+ }
+}
