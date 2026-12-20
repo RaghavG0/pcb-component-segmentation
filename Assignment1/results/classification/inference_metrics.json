@@ -1,0 +1,376 @@
+{
+  "checkpoint": "best_classification.ckpt",
+  "config_name": "cls_mnv3s_strong128",
+  "threshold": 0.67,
+  "total_params": 1543481,
+  "num_instances": 5832,
+  "precision_macro": 0.6038522340387258,
+  "recall_macro": 0.39774851581826964,
+  "f1_macro": 0.4564749876339542,
+  "S_cls": 0.4742051425517716,
+  "accuracy": 0.8302469135802469,
+  "per_class": {
+    "R": {
+      "precision": 0.970954356846473,
+      "recall": 0.9208066896212493,
+      "f1": 0.9452158545821763,
+      "support": 2033
+    },
+    "C": {
+      "precision": 0.9745275267050123,
+      "recall": 0.9193798449612403,
+      "f1": 0.9461507778220981,
+      "support": 2580
+    },
+    "U": {
+      "precision": 0.7373737373737373,
+      "recall": 0.6996805111821086,
+      "f1": 0.7180327868852459,
+      "support": 313
+    },
+    "Q": {
+      "precision": 0.5975609756097561,
+      "recall": 0.5268817204301075,
+      "f1": 0.56,
+      "support": 93
+    },
+    "J": {
+      "precision": 0.7333333333333333,
+      "recall": 0.6346153846153846,
+      "f1": 0.6804123711340206,
+      "support": 156
+    },
+    "L": {
+      "precision": 0.5342465753424658,
+      "recall": 0.42391304347826086,
+      "f1": 0.4727272727272727,
+      "support": 92
+    },
+    "RA": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5
+    },
+    "D": {
+      "precision": 0.3333333333333333,
+      "recall": 0.203125,
+      "f1": 0.2524271844660194,
+      "support": 64
+    },
+    "RN": {
+      "precision": 0.8863636363636364,
+      "recall": 0.6964285714285714,
+      "f1": 0.78,
+      "support": 56
+    },
+    "TP": {
+      "precision": 0.9333333333333333,
+      "recall": 0.29473684210526313,
+      "f1": 0.448,
+      "support": 95
+    },
+    "IC": {
+      "precision": 0.041666666666666664,
+      "recall": 0.04918032786885246,
+      "f1": 0.045112781954887216,
+      "support": 61
+    },
+    "P": {
+      "precision": 0.6578947368421053,
+      "recall": 0.7352941176470589,
+      "f1": 0.6944444444444444,
+      "support": 34
+    },
+    "CR": {
+      "precision": 0.9090909090909091,
+      "recall": 0.3225806451612903,
+      "f1": 0.47619047619047616,
+      "support": 31
+    },
+    "M": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 65
+    },
+    "BTN": {
+      "precision": 1.0,
+      "recall": 0.4375,
+      "f1": 0.6086956521739131,
+      "support": 16
+    },
+    "FB": {
+      "precision": 1.0,
+      "recall": 0.2727272727272727,
+      "f1": 0.42857142857142855,
+      "support": 11
+    },
+    "SW": {
+      "precision": 0.7142857142857143,
+      "recall": 0.35714285714285715,
+      "f1": 0.47619047619047616,
+      "support": 14
+    },
+    "T": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 7
+    },
+    "F": {
+      "precision": 0.5,
+      "recall": 0.1111111111111111,
+      "f1": 0.18181818181818182,
+      "support": 18
+    },
+    "LED": {
+      "precision": 0.9607843137254902,
+      "recall": 0.8596491228070176,
+      "f1": 0.9074074074074074,
+      "support": 57
+    },
+    "S": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3
+    },
+    "JP": {
+      "precision": 0.8,
+      "recall": 0.2857142857142857,
+      "f1": 0.42105263157894735,
+      "support": 28
+    }
+  },
+  "per_image": {
+    "Graph-W/MicroZed_Bottom": {
+      "instances": 204,
+      "accuracy": 0.8774509803921569
+    },
+    "Graph-W/ML450_Top1": {
+      "instances": 396,
+      "accuracy": 0.8838383838383839
+    },
+    "Graph-W/UTL-103": {
+      "instances": 141,
+      "accuracy": 0.8156028368794326
+    },
+    "Graph-W/ThingMagicM6e": {
+      "instances": 113,
+      "accuracy": 0.49557522123893805
+    },
+    "Graph-W/Arty_Bottom": {
+      "instances": 374,
+      "accuracy": 0.9171122994652406
+    },
+    "Graph-W/EDA-008_Top": {
+      "instances": 90,
+      "accuracy": 0.8666666666666667
+    },
+    "Graph-W/Spartan6Redux_Top": {
+      "instances": 79,
+      "accuracy": 0.8734177215189873
+    },
+    "Graph-W/XLVDSproSupply_Top1": {
+      "instances": 384,
+      "accuracy": 0.796875
+    },
+    "Graph-W/RPI3B_Top": {
+      "instances": 133,
+      "accuracy": 0.849624060150376
+    },
+    "Graph-W/OlimexRed": {
+      "instances": 100,
+      "accuracy": 0.47
+    },
+    "Graph-F/pcb_100b_cc_34": {
+      "instances": 269,
+      "accuracy": 0.966542750929368
+    },
+    "Graph-F/pcb_71f_cc_32": {
+      "instances": 86,
+      "accuracy": 0.9418604651162791
+    },
+    "Graph-F/pcb_6f_cc_9": {
+      "instances": 10,
+      "accuracy": 0.6
+    },
+    "Graph-F/pcb_4b_cc_11": {
+      "instances": 3,
+      "accuracy": 1.0
+    },
+    "Graph-F/pcb_48f_cc_26": {
+      "instances": 48,
+      "accuracy": 0.5208333333333334
+    },
+    "Graph-F/pcb_6f_cc_10": {
+      "instances": 10,
+      "accuracy": 0.8
+    },
+    "Graph-F/pcb_8b_cc_3": {
+      "instances": 165,
+      "accuracy": 0.9939393939393939
+    },
+    "Graph-F/pcb_6b_cc_4": {
+      "instances": 30,
+      "accuracy": 0.43333333333333335
+    },
+    "Graph-F/pcb_6b_cc_3": {
+      "instances": 26,
+      "accuracy": 0.5769230769230769
+    },
+    "Graph-F/pcb_87f_cc_33": {
+      "instances": 163,
+      "accuracy": 0.7607361963190185
+    },
+    "Graph-F/pcb_98f_cc_33": {
+      "instances": 140,
+      "accuracy": 0.8571428571428571
+    },
+    "Graph-F/pcb_31f_cc_19": {
+      "instances": 71,
+      "accuracy": 0.8309859154929577
+    },
+    "Graph-F/pcb_8b_cc_10": {
+      "instances": 166,
+      "accuracy": 0.927710843373494
+    },
+    "Graph-F/pcb_39b_cc_13": {
+      "instances": 52,
+      "accuracy": 0.8653846153846154
+    },
+    "Graph-F/pcb_8b_cc_5": {
+      "instances": 166,
+      "accuracy": 0.9819277108433735
+    },
+    "Graph-F/pcb_6f_cc_3": {
+      "instances": 10,
+      "accuracy": 0.7
+    },
+    "Graph-F/pcb_42f_cc_13": {
+      "instances": 9,
+      "accuracy": 0.3333333333333333
+    },
+    "Graph-F/pcb_36f_cc_11": {
+      "instances": 88,
+      "accuracy": 0.9318181818181818
+    },
+    "Graph-F/pcb_8b_cc_9": {
+      "instances": 165,
+      "accuracy": 0.9515151515151515
+    },
+    "Graph-F/pcb_50b_cc_26": {
+      "instances": 161,
+      "accuracy": 0.906832298136646
+    },
+    "Graph-F/pcb_6b_cc_7": {
+      "instances": 30,
+      "accuracy": 0.26666666666666666
+    },
+    "Graph-F/pcb_16f_cc_11": {
+      "instances": 53,
+      "accuracy": 0.8301886792452831
+    },
+    "Graph-F/pcb_6b_cc_8": {
+      "instances": 26,
+      "accuracy": 0.5769230769230769
+    },
+    "Graph-F/pcb_23f_cc_12": {
+      "instances": 67,
+      "accuracy": 0.6119402985074627
+    },
+    "Graph-F/pcb_18f_cc_12": {
+      "instances": 109,
+      "accuracy": 0.1651376146788991
+    },
+    "Graph-F/pcb_19f_cc_12": {
+      "instances": 142,
+      "accuracy": 0.7816901408450704
+    },
+    "Graph-F/pcb_94f_cc_33": {
+      "instances": 419,
+      "accuracy": 0.8496420047732697
+    },
+    "Graph-F/pcb_6f_cc_8": {
+      "instances": 10,
+      "accuracy": 0.7
+    },
+    "Graph-F/pcb_8b_cc_6": {
+      "instances": 166,
+      "accuracy": 0.9819277108433735
+    },
+    "Graph-F/pcb_50f_cc_26": {
+      "instances": 47,
+      "accuracy": 0.5106382978723404
+    },
+    "Graph-F/pcb_6b_cc_5": {
+      "instances": 28,
+      "accuracy": 0.35714285714285715
+    },
+    "Graph-F/pcb_93f_cc_35": {
+      "instances": 10,
+      "accuracy": 0.7
+    },
+    "Graph-F/pcb_47f_cc_27": {
+      "instances": 7,
+      "accuracy": 0.14285714285714285
+    },
+    "Graph-F/pcb_8b_cc_4": {
+      "instances": 165,
+      "accuracy": 0.9575757575757575
+    },
+    "Graph-F/pcb_32f_cc_12": {
+      "instances": 119,
+      "accuracy": 0.907563025210084
+    },
+    "Graph-F/pcb_43f_cc_14": {
+      "instances": 58,
+      "accuracy": 0.9655172413793104
+    },
+    "Graph-F/pcb_6f_cc_5": {
+      "instances": 10,
+      "accuracy": 0.7
+    },
+    "Graph-F/pcb_41f_cc_17": {
+      "instances": 1,
+      "accuracy": 0.0
+    },
+    "Graph-F/pcb_93b_cc_35": {
+      "instances": 2,
+      "accuracy": 0.5
+    },
+    "Graph-F/pcb_6b_cc_9": {
+      "instances": 26,
+      "accuracy": 0.5384615384615384
+    },
+    "Graph-F/pcb_6b_cc_6": {
+      "instances": 27,
+      "accuracy": 0.48148148148148145
+    },
+    "Graph-F/pcb_6f_cc_4": {
+      "instances": 10,
+      "accuracy": 0.8
+    },
+    "Graph-F/pcb_34b_cc_11": {
+      "instances": 48,
+      "accuracy": 0.8958333333333334
+    },
+    "Graph-F/pcb_8b_cc_7": {
+      "instances": 165,
+      "accuracy": 0.9272727272727272
+    },
+    "Graph-F/pcb_6b_cc_10": {
+      "instances": 26,
+      "accuracy": 0.5769230769230769
+    },
+    "Graph-F/pcb_24f_cc_11": {
+      "instances": 44,
+      "accuracy": 0.11363636363636363
+    },
+    "Graph-F/pcb_8b_cc_8": {
+      "instances": 165,
+      "accuracy": 1.0
+    }
+  }
+}
