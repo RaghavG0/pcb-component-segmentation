@@ -1,0 +1,353 @@
+{
+  "num_classes": 25,
+  "classes": [
+    {
+      "id": 1,
+      "designator": "R",
+      "name": "Resistor",
+      "color": "#E53935"
+    },
+    {
+      "id": 2,
+      "designator": "C",
+      "name": "Capacitor",
+      "color": "#1E88E5"
+    },
+    {
+      "id": 3,
+      "designator": "U",
+      "name": "Integrated Circuit (U)",
+      "color": "#00ACC1"
+    },
+    {
+      "id": 4,
+      "designator": "Q",
+      "name": "Discrete Transistor",
+      "color": "#8E24AA"
+    },
+    {
+      "id": 5,
+      "designator": "J",
+      "name": "Connector",
+      "color": "#FB8C00"
+    },
+    {
+      "id": 6,
+      "designator": "L",
+      "name": "Inductor",
+      "color": "#43A047"
+    },
+    {
+      "id": 7,
+      "designator": "RA",
+      "name": "Resistor Coil",
+      "color": "#6D4C41"
+    },
+    {
+      "id": 8,
+      "designator": "D",
+      "name": "Diode",
+      "color": "#D81B60"
+    },
+    {
+      "id": 9,
+      "designator": "RN",
+      "name": "Resistor Network",
+      "color": "#3949AB"
+    },
+    {
+      "id": 10,
+      "designator": "TP",
+      "name": "Test Point",
+      "color": "#C0CA33"
+    },
+    {
+      "id": 11,
+      "designator": "IC",
+      "name": "Integrated Circuit (IC)",
+      "color": "#00897B"
+    },
+    {
+      "id": 12,
+      "designator": "P",
+      "name": "Plug",
+      "color": "#FFB300"
+    },
+    {
+      "id": 13,
+      "designator": "CR",
+      "name": "Thyristor",
+      "color": "#5E35B1"
+    },
+    {
+      "id": 14,
+      "designator": "M",
+      "name": "Motor",
+      "color": "#039BE5"
+    },
+    {
+      "id": 15,
+      "designator": "BTN",
+      "name": "Button",
+      "color": "#757575"
+    },
+    {
+      "id": 16,
+      "designator": "FB",
+      "name": "Ferrite Bead",
+      "color": "#FDD835"
+    },
+    {
+      "id": 17,
+      "designator": "CRA",
+      "name": "CRA",
+      "color": "#212121"
+    },
+    {
+      "id": 18,
+      "designator": "SW",
+      "name": "Switch (SW)",
+      "color": "#7E57C2"
+    },
+    {
+      "id": 19,
+      "designator": "T",
+      "name": "Transformer",
+      "color": "#F4511E"
+    },
+    {
+      "id": 20,
+      "designator": "F",
+      "name": "Fuse",
+      "color": "#2E7D32"
+    },
+    {
+      "id": 21,
+      "designator": "V",
+      "name": "Vacuum Tube",
+      "color": "#283593"
+    },
+    {
+      "id": 22,
+      "designator": "LED",
+      "name": "Light Emitting Diode",
+      "color": "#7CB342"
+    },
+    {
+      "id": 23,
+      "designator": "S",
+      "name": "Switch (S)",
+      "color": "#546E7A"
+    },
+    {
+      "id": 24,
+      "designator": "QA",
+      "name": "QA",
+      "color": "#C2185B"
+    },
+    {
+      "id": 25,
+      "designator": "JP",
+      "name": "Jumper Link",
+      "color": "#F9A825"
+    }
+  ],
+  "ignore_label": 0,
+  "graph_f": {
+    "source": "FPIC (GraphPCB Graph-F mask_dir)",
+    "encoding": "RGB semantic mask; instances = 8-connected components per class color",
+    "mask_rgb_to_designator": {
+      "R": [
+        255,
+        0,
+        0
+      ],
+      "C": [
+        255,
+        255,
+        0
+      ],
+      "U": [
+        0,
+        234,
+        255
+      ],
+      "Q": [
+        170,
+        0,
+        255
+      ],
+      "J": [
+        255,
+        127,
+        0
+      ],
+      "L": [
+        191,
+        255,
+        0
+      ],
+      "RA": [
+        0,
+        149,
+        255
+      ],
+      "D": [
+        106,
+        255,
+        0
+      ],
+      "RN": [
+        0,
+        64,
+        255
+      ],
+      "TP": [
+        237,
+        185,
+        185
+      ],
+      "IC": [
+        185,
+        215,
+        237
+      ],
+      "P": [
+        231,
+        233,
+        185
+      ],
+      "CR": [
+        220,
+        185,
+        237
+      ],
+      "M": [
+        185,
+        237,
+        224
+      ],
+      "BTN": [
+        143,
+        35,
+        35
+      ],
+      "FB": [
+        35,
+        98,
+        143
+      ],
+      "CRA": [
+        143,
+        106,
+        35
+      ],
+      "SW": [
+        107,
+        35,
+        143
+      ],
+      "T": [
+        79,
+        143,
+        35
+      ],
+      "F": [
+        115,
+        115,
+        115
+      ],
+      "V": [
+        204,
+        204,
+        204
+      ],
+      "LED": [
+        245,
+        130,
+        48
+      ],
+      "S": [
+        220,
+        190,
+        255
+      ],
+      "QA": [
+        170,
+        255,
+        195
+      ],
+      "JP": [
+        255,
+        250,
+        200
+      ]
+    },
+    "color_tolerance_l2": 40,
+    "min_instance_area_px": 40,
+    "color_source": "CandleLabAI/PCBSegClassNet src/data/create_mask.py"
+  },
+  "graph_w": {
+    "source": "WACV 2019 PCB (GraphPCB Graph-W mask_dir, Pascal-VOC XML boxes)",
+    "label_format": "<component type> <designator>, e.g. 'resistor R30'",
+    "type_to_designator": {
+      "resistor": "R",
+      "capacitor": "C",
+      "electrolytic capacitor": "C",
+      "ic": "U",
+      "clock": "U",
+      "transistor": "Q",
+      "connector": "J",
+      "inductor": "L",
+      "diode": "D",
+      "zener diode": "D",
+      "diode zener array": "D",
+      "resistor network": "RN",
+      "test point": "TP",
+      "led": "LED",
+      "button": "BTN",
+      "ferrite bead": "FB",
+      "switch": "SW",
+      "transformer": "T",
+      "fuse": "F",
+      "jumper": "JP",
+      "resistor jumper": "JP",
+      "capacitor jumper": "JP"
+    },
+    "designator_overrides": {
+      "ic": {
+        "IC": "IC",
+        "U": "U"
+      },
+      "connector": {
+        "P": "P",
+        "JP": "JP",
+        "J": "J",
+        "CN": "J"
+      },
+      "switch": {
+        "S": "S",
+        "SW": "SW"
+      },
+      "transistor": {
+        "Q": "Q",
+        "CR": "CR"
+      }
+    },
+    "ignored_types": [
+      "text",
+      "component text",
+      "pads",
+      "pins",
+      "unknown",
+      "emi filter",
+      "potentiometer",
+      "display",
+      "heatsink",
+      "battery",
+      "buzzer"
+    ],
+    "mask_note": "Graph-W provides boxes only; segmentation targets use the filled box as the instance mask."
+  },
+  "splits": "Official GraphPCB train/test partition from graphs/{train,test}/graph_<id>_<image>.pt; validation = 15% of train images (seed 42)."
+}

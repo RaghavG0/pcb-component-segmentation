@@ -1,0 +1,121 @@
+seed: 42
+group: CSF425_2026_13
+
+environment:
+  python: "3.11.13"
+  torch: "2.7.1+cu128"
+  torchvision: "0.22.1+cu128"
+  pip:
+    - ultralytics==8.4.176
+    - timm==1.0.30
+    - scikit-learn
+    - matplotlib
+    - seaborn
+    - opencv-python-headless
+    - pyyaml
+    - pandas
+    - tqdm
+
+data:
+  raw_dir: data/raw/GraphPCB
+  processed_dir: data/processed
+  val_frac: 0.15
+  data_ratio: 1.0
+
+classification:
+  crop_size: 96
+  crop_pad: 0.15
+  batch_size: 256
+  num_workers: 4
+  trials:
+    - name: cls_scratch_cnn
+      arch: scratch_cnn
+      pretrained: false
+      freeze_backbone: false
+      epochs: 30
+      lr: 0.003
+      loss: ce_weighted
+      sampler: none
+    - name: cls_mnv3s_finetune
+      arch: mobilenetv3_small_100
+      pretrained: true
+      freeze_backbone: false
+      epochs: 25
+      lr: 0.001
+      loss: focal
+      sampler: sqrt_balanced
+    - name: cls_mnv3s_partial
+      arch: mobilenetv3_small_100
+      pretrained: true
+      freeze_backbone: partial
+      epochs: 25
+      lr: 0.002
+      loss: focal
+      sampler: sqrt_balanced
+    - name: cls_effb0_finetune
+      arch: efficientnet_b0
+      pretrained: true
+      freeze_backbone: false
+      epochs: 20
+      lr: 0.001
+      loss: focal
+      sampler: sqrt_balanced
+    - name: cls_mnv3s_strong128
+      arch: mobilenetv3_small_100
+      pretrained: true
+      freeze_backbone: false
+      epochs: 40
+      lr: 0.0015
+      loss: focal
+      sampler: sqrt_balanced
+      input_size: 128
+      aug: strong
+    - name: cls_effb0_strong128
+      arch: efficientnet_b0
+      pretrained: true
+      freeze_backbone: false
+      epochs: 30
+      lr: 0.001
+      loss: focal
+      sampler: sqrt_balanced
+      input_size: 128
+      aug: strong
+    - name: cls_scratch_strong
+      arch: scratch_cnn
+      pretrained: false
+      freeze_backbone: false
+      epochs: 60
+      lr: 0.003
+      loss: focal
+      sampler: sqrt_balanced
+      aug: strong
+
+segmentation:
+  tile: 1024
+  overlap: 0.2
+  min_tile_px: 6
+  scale:
+    Graph-W: 1.0
+    Graph-F: 0.5
+  workers: 4
+  trials:
+    - name: seg_yolo11n_640
+      weights: yolo11n-seg.pt
+      imgsz: 640
+      epochs: 40
+      batch: 16
+    - name: seg_yolo11n_1024
+      weights: yolo11n-seg.pt
+      imgsz: 1024
+      epochs: 40
+      batch: 8
+    - name: seg_yolov8n_1024
+      weights: yolov8n-seg.pt
+      imgsz: 1024
+      epochs: 40
+      batch: 8
+    - name: seg_yolo11n_1024_long
+      weights: checkpoints/seg_yolo11n_1024.pt
+      imgsz: 1024
+      epochs: 60
+      batch: 8
