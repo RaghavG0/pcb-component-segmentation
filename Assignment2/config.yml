@@ -1,0 +1,96 @@
+seed: 42
+group: CSF425_2026_13
+assignment: II
+
+environment:
+  python: "3.11.13"
+  torch: "2.7.1+cu128"
+  torchvision: "0.22.1+cu128"
+  pip:
+    - timm==1.0.30
+    - ultralytics==8.4.176
+    - scipy
+    - opencv-python-headless
+    - numpy
+    - pillow
+    - matplotlib
+    - pyyaml
+    - pandas
+
+paths:
+  graphpcb_raw: data/raw/GraphPCB
+  a1_splits: data/a1_splits.json
+  tiles: data/tiles
+  dslr: data/pcb_dslr
+  runs: runs
+  a1_segment_ckpt: ../Assignment1/checkpoints/best_segment.ckpt
+
+data:
+  num_classes: 25
+  scale:
+    Graph-W: 1.0
+    Graph-F: 0.5
+  tile: 1024
+  overlap: 0.2
+  min_tile_px: 6
+  data_ratio: 1.0
+  graphw_sam_refine: true
+
+dslr:
+  inference_scale: 0.75
+  tile: 1024
+  overlap: 0.25
+  public_subset_rule: "pcb ids 1, 15, 29, ..., 155 (every 14th board), image rec1"
+
+model:
+  backbone: convnext_nano.in12k_ft_in1k
+  hidden_dim: 192
+  num_queries: 300
+  enc_layers: 3
+  dec_layers: 6
+  ffn_dim: 384
+  heads: 8
+  points: 4
+
+train:
+  crop: 768
+  batch: 8
+  iters: 24000
+  lr: 0.0002
+  backbone_lr_mult: 0.1
+  weight_decay: 0.05
+  warmup: 500
+  scale_jitter: [0.6, 1.8]
+  background_aug_p: 0.3
+  eval_every: 2000
+  workers: 3
+  loss:
+    class_weight: 2.0
+    mask_bce_weight: 5.0
+    mask_dice_weight: 5.0
+    no_object_weight: 0.1
+    boundary_weight: 4.0
+
+trials:
+  - name: m2f_vanilla
+    query_mode: learned
+    boundary_loss: false
+    class_balance: false
+  - name: m2f_qsel
+    query_mode: select
+    boundary_loss: false
+    class_balance: false
+  - name: m2f_pcb
+    query_mode: select
+    boundary_loss: true
+    class_balance: true
+
+teacher:
+  detector: yolo26l-seg.pt
+  sam: sam2.1_b.pt
+  imgsz: 1024
+  epochs: 60
+  hours: 2.5
+  conf_keep: 0.5
+  conf_ignore: 0.25
+  mask_nms_iou: 0.6
